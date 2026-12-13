@@ -1,0 +1,41 @@
+{
+  "pending": [
+    {
+      "slug": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-6355",
+      "title": "WFCO WF-8955-AD-REP Compatible Replacement for Magnetek 6355",
+      "category": "12V Converters",
+      "compat_key": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-6355"
+    },
+    {
+      "slug": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-7355",
+      "title": "WFCO WF-8955-AD-REP Compatible Replacement for Magnetek 7355",
+      "category": "12V Converters",
+      "compat_key": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-7355"
+    },
+    {
+      "slug": "wfco-wf-8955-ad-mba-vs-wf-8955-ad-rep-difference",
+      "title": "WFCO WF-8955-AD-MBA vs WF-8955-AD-REP Difference",
+      "category": "12V Converters",
+      "compat_key": "wfco-wf-8955-ad-mba-vs-wf-8955-ad-rep-difference"
+    },
+    {
+      "slug": "victron-orion-tr-smart-12-12-30-lithium-battery-charging-compatibility",
+      "title": "Victron Orion-Tr Smart 12/12-30 Lithium Battery Charging Compatibility",
+      "category": "DC-DC & Lithium",
+      "compat_key": "victron-orion-tr-smart-12-12-30-lithium-battery-charging-compatibility"
+    },
+    {
+      "slug": "renogy-rover-2-20a-30a-40a-lifepo4-battery-compatibility",
+      "title": "Renogy Rover 2 20A 30A 40A LiFePO4 Battery Compatibility",
+      "category": "Solar & Lithium",
+      "compat_key": "renogy-rover-2-20a-30a-40a-lifepo4-battery-compatibility"
+    },
+    {
+      "slug": "lippert-ground-control-tt-fault-codes-overview",
+      "title": "Lippert Ground Control TT Fault Codes & Diagnostic Guide",
+      "category": "Leveling & Diagnostics",
+      "compat_key": "lippert-ground-control-tt-fault-codes-overview"
+    }
+  ],
+  "published": []
+}
