@@ -1,0 +1,51 @@
+{
+  "WF-8955-AD-REP": {
+    "brand": "WFCO",
+    "name": "WF-8955-AD-REP Converter Replacement Kit",
+    "category": "12V Converters & Power Centers",
+    "specs": "55A DC output, 105-130V AC input, Auto-Detect lithium & lead-acid charging profile",
+    "source_url": "https://www.wfcotech.com/"
+  },
+  "MAGNETEK-6355": {
+    "brand": "Magnetek",
+    "name": "6355 Series Converter / Power Center",
+    "category": "12V Converters & Power Centers",
+    "specs": "Legacy RV power center / converter series commonly cross-referenced to WF-8955 series",
+    "source_url": "https://www.wfcotech.com/"
+  },
+  "MAGNETEK-7355": {
+    "brand": "Magnetek",
+    "name": "7355 Series Converter / Power Center",
+    "category": "12V Converters & Power Centers",
+    "specs": "Legacy RV power center / converter series commonly cross-referenced to WF-8955 series",
+    "source_url": "https://www.wfcotech.com/"
+  },
+  "WF-8955-AD-MBA": {
+    "brand": "WFCO",
+    "name": "WF-8955-AD-MBA Main Board Assembly",
+    "category": "12V Converters & Power Centers",
+    "specs": "55A replacement main board assembly for compatible WF-8955 / WF-8900 series enclosures",
+    "source_url": "https://www.wfcotech.com/"
+  },
+  "VICTRON-ORION-TR-12-12-30": {
+    "brand": "Victron Energy",
+    "name": "Orion-Tr Smart 12/12-30A DC-DC Charger",
+    "category": "DC-DC & Lithium Charging",
+    "specs": "12V to 12V 30A smart DC-DC charger with configurable lithium & lead-acid profiles",
+    "source_url": "https://www.victronenergy.com/"
+  },
+  "RENOGY-ROVER-2": {
+    "brand": "Renogy",
+    "name": "Rover 2 MPPT Charge Controller (20A / 30A / 40A)",
+    "category": "Solar & Battery Compatibility",
+    "specs": "MPPT solar charge controller supporting LiFePO4 (LFP) and lead-acid battery chemistry settings",
+    "source_url": "https://www.renogy.com/"
+  },
+  "LIPPERT-GROUND-CONTROL-TT": {
+    "brand": "Lippert",
+    "name": "Ground Control TT Leveling System",
+    "category": "Leveling & Fault Diagnostics",
+    "specs": "Travel trailer electric leveling controller with diagnostic status/error indicators",
+    "source_url": "https://www.lci1.com/"
+  }
+}
