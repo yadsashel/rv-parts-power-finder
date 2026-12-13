@@ -1,0 +1,80 @@
+{
+  "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-6355": {
+    "status": "Confirmed Cross-Reference (Verify Enclosure & Wiring)",
+    "direct_answer": "The WFCO WF-8955-AD-REP is a widely referenced 55A converter replacement option for Magnetek 6355-series setups, provided amperage rating, enclosure fit, and DC/AC wiring match your existing power center.",
+    "target_model": "MAGNETEK-6355",
+    "recommended_model": "WF-8955-AD-REP",
+    "checks_before_buying": [
+      "Confirm your existing converter amperage rating and AC breaker/DC fuse sizing.",
+      "Verify physical cutout dimensions and wire gauge before installation.",
+      "Confirm battery chemistry needs (LiFePO4 vs. lead-acid) and Auto-Detect behavior."
+    ],
+    "safety_note": "Disconnect shore power and battery power before inspecting converter compartments. Leave AC mains and high-current wiring to a qualified RV technician if unsure.",
+    "source_url": "https://www.wfcotech.com/"
+  },
+  "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-7355": {
+    "status": "Confirmed Cross-Reference (Verify Panel & Load Specs)",
+    "direct_answer": "The WFCO WF-8955-AD-REP is commonly cross-referenced as a 55A replacement converter for Magnetek 7355 units, subject to verifying model revision, mounting clearance, and circuit ratings.",
+    "target_model": "MAGNETEK-7355",
+    "recommended_model": "WF-8955-AD-REP",
+    "checks_before_buying": [
+      "Check the exact label on your Magnetek 7355 unit for rating and revision details.",
+      "Verify mounting space and terminal connections in the power center bay.",
+      "Check whether your battery bank uses AGM, flooded lead-acid, or LiFePO4."
+    ],
+    "safety_note": "Always isolate 120V AC and 12V DC sources before checking terminals. Consult a certified RV service tech for electrical work.",
+    "source_url": "https://www.wfcotech.com/"
+  },
+  "wfco-wf-8955-ad-mba-vs-wf-8955-ad-rep-difference": {
+    "status": "Component Scope Difference (Board vs. Kit)",
+    "direct_answer": "The WF-8955-AD-MBA is the 55A main board assembly, whereas the WF-8955-AD-REP is the replacement converter kit—choosing between them depends on whether you need only the board assembly or a full replacement kit for your series.",
+    "target_model": "WF-8955-AD-MBA",
+    "recommended_model": "WF-8955-AD-REP",
+    "checks_before_buying": [
+      "Confirm exact part number needed for your WFCO power center chassis.",
+      "Check whether hardware, faceplates, or harness details differ in your specific unit.",
+      "Verify battery charging profile compatibility with your battery bank."
+    ],
+    "safety_note": "Turn off AC shore/generator power and disconnect battery negative before servicing power center internals.",
+    "source_url": "https://www.wfcotech.com/"
+  },
+  "victron-orion-tr-smart-12-12-30-lithium-battery-charging-compatibility": {
+    "status": "Compatible When Configured for Lithium Profile",
+    "direct_answer": "The Victron Orion-Tr Smart 12/12-30A DC-DC charger can charge 12V lithium (LiFePO4) batteries when configured with appropriate charge voltages and charge/engine-shutdown settings.",
+    "target_model": "VICTRON-ORION-TR-12-12-30",
+    "recommended_model": "VICTRON-ORION-TR-12-12-30",
+    "checks_before_buying": [
+      "Verify your LiFePO4 battery manufacturer's recommended absorption/float/BMS limits.",
+      "Check alternator rating and cable sizing/fusing for continuous 30A transfer.",
+      "Configure engine detection or ignition trigger settings properly in VictronConnect."
+    ],
+    "safety_note": "Use proper overcurrent protection near both starter and house batteries, and follow battery BMS and manufacturer limits.",
+    "source_url": "https://www.victronenergy.com/"
+  },
+  "renogy-rover-2-20a-30a-40a-lifepo4-battery-compatibility": {
+    "status": "Compatible With LiFePO4 (LFP) Battery Setting",
+    "direct_answer": "Renogy Rover 2 MPPT charge controllers (20A/30A/40A) support LiFePO4 (LFP) battery selection alongside standard lead-acid options, provided solar array voltage/current and battery specs stay within controller limits.",
+    "target_model": "RENOGY-ROVER-2",
+    "recommended_model": "RENOGY-ROVER-2",
+    "checks_before_buying": [
+      "Select the LFP / lithium battery setting and verify voltage parameters against your battery datasheet.",
+      "Confirm total solar panel Voc and amperage do not exceed the chosen Rover 2 rating.",
+      "Check wire gauge, fuse sizing, and temperature/charging restrictions in cold weather."
+    ],
+    "safety_note": "Follow proper solar disconnect order and lithium low-temperature charging rules specified by your battery maker.",
+    "source_url": "https://www.renogy.com/"
+  },
+  "lippert-ground-control-tt-fault-codes-overview": {
+    "status": "Diagnostic Reference (Verify Exact Controller & Code)",
+    "direct_answer": "Lippert Ground Control TT systems display diagnostic fault codes and status alerts to flag power, sensor, or stroke issues—always match the exact code and controller revision to Lippert's official service manual.",
+    "target_model": "LIPPERT-GROUND-CONTROL-TT",
+    "recommended_model": "LIPPERT-GROUND-CONTROL-TT",
+    "checks_before_buying": [
+      "Note the exact fault message/code displayed on the touch/control pad.",
+      "Check battery voltage under load and inspect visible wiring/connectors safely.",
+      "Verify exact replacement part numbers with Lippert documentation before ordering."
+    ],
+    "safety_note": "Never work under a raised RV or trailer without rated jack stands/supports and chocked wheels.",
+    "source_url": "https://www.lci1.com/"
+  }
+}
