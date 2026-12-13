@@ -405,10 +405,10 @@ def rebuild_index_and_seo(published: list, components: dict, compat_map: dict) -
                 with open(f"{PUBLIC_DIR}/{ver_file}", "w", encoding="utf-8") as dst:
                     dst.write(src.read())
     for ver_file in ("google1dca411aa188f10d.html", "BingSiteAuth.xml", "sw.js"):
-    if os.path.exists(ver_file):
-        with open(ver_file, "r", encoding="utf-8") as src:
-            with open(f"{PUBLIC_DIR}/{ver_file}", "w", encoding="utf-8") as dst:
-                dst.write(src.read())
+        if os.path.exists(ver_file):
+            with open(ver_file, "r", encoding="utf-8") as src:
+                 with open(f"{PUBLIC_DIR}/{ver_file}", "w", encoding="utf-8") as dst:
+                      dst.write(src.read())
 
     for p in published:
         c_key = p.get("compat_key") or p.get("slug")
