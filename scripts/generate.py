@@ -132,11 +132,13 @@ def generate_explanation_and_faqs(title: str, compat: dict, target_comp: dict, r
 
 
 def render_ad_box(code: str, slot_id: str) -> str:
-    if not code:
+    cleaned = (code or "").strip()
+    if not cleaned:
         return ""
     return (
-        f'<div id="{slot_id}" class="my-6 p-3 rounded-2xl bg-[#111115] border border-zinc-800/90 '
-        f'flex justify-center items-center min-h-[80px] overflow-hidden">{code}</div>'
+        f'<div id="{slot_id}" data-ad-slot="{slot_id}" '
+        f'class="my-6 p-3 rounded-2xl bg-[#111115] border border-zinc-800/90 '
+        f'flex flex-col justify-center items-center min-h-[90px] overflow-hidden">{cleaned}</div>'
     )
 
 
@@ -396,17 +398,12 @@ def write_legal_pages(year: int) -> list[str]:
 def rebuild_index_and_seo(published: list, components: dict, compat_map: dict) -> None:
     year = datetime.now(timezone.utc).year
     legal_files = write_legal_pages(year)
-    gsc_file = "google1dca411aa188f10d.html"
-    if os.path.exists(gsc_file):
-        with open(gsc_file, "r", encoding="utf-8") as src:
-            with open(f"{PUBLIC_DIR}/{gsc_file}", "w", encoding="utf-8") as dst:
-                dst.write(src.read())
-    bing_file = "BingSiteAuth.xml"
-    if os.path.exists(bing_file):
-       with open(bing_file, "r", encoding="utf-8") as src:
-           with open(f"{PUBLIC_DIR}/{bing_file}", "w", encoding="utf-8") as dst:
-               dst.write(src.read())
 
+    for ver_file in ("google1dca411aa188f10d.html", "BingSiteAuth.xml"):
+        if os.path.exists(ver_file):
+            with open(ver_file, "r", encoding="utf-8") as src:
+                with open(f"{PUBLIC_DIR}/{ver_file}", "w", encoding="utf-8") as dst:
+                    dst.write(src.read())
 
     for p in published:
         c_key = p.get("compat_key") or p.get("slug")
