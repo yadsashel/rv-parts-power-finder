@@ -1,12 +1,6 @@
 {
   "pending": [
     {
-      "slug": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-7355",
-      "title": "WFCO WF-8955-AD-REP Compatible Replacement for Magnetek 7355",
-      "category": "12V Converters",
-      "compat_key": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-7355"
-    },
-    {
       "slug": "wfco-wf-8955-ad-mba-vs-wf-8955-ad-rep-difference",
       "title": "WFCO WF-8955-AD-MBA vs WF-8955-AD-REP Difference",
       "category": "12V Converters",
@@ -42,6 +36,29 @@
         "faqs": [
           {
             "q": "What should I verify before acting on WFCO WF-8955-AD-REP Compatible Replacement for Magnetek 6355?",
+            "a": "Confirm existing amperage ratings, physical fitment, wiring gauge/connectors, and battery chemistry requirements against manufacturer manuals."
+          },
+          {
+            "q": "Does AI decide compatibility automatically?",
+            "a": "No. Fitment and cross-reference notes come from structured records and manufacturer documentation—never guessed by AI."
+          },
+          {
+            "q": "When should I consult a qualified RV technician?",
+            "a": "Always consult a qualified technician for 120V AC shore power, high-current DC wiring, or unfamiliar charging setups."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-7355",
+      "title": "WFCO WF-8955-AD-REP Compatible Replacement for Magnetek 7355",
+      "category": "12V Converters",
+      "compat_key": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-7355",
+      "pack": {
+        "explanation": "This reference page compares WF-8955-AD-REP Converter Replacement Kit against 7355 Series Converter / Power Center using documented specifications (55A DC output, 105-130V AC input, Auto-Detect lithium & lead-acid charging profile). Always verify physical clearances, electrical ratings, and manufacturer documentation before purchasing.",
+        "faqs": [
+          {
+            "q": "What should I verify before acting on WFCO WF-8955-AD-REP Compatible Replacement for Magnetek 7355?",
             "a": "Confirm existing amperage ratings, physical fitment, wiring gauge/connectors, and battery chemistry requirements against manufacturer manuals."
           },
           {
