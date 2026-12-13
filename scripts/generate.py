@@ -401,6 +401,12 @@ def rebuild_index_and_seo(published: list, components: dict, compat_map: dict) -
         with open(gsc_file, "r", encoding="utf-8") as src:
             with open(f"{PUBLIC_DIR}/{gsc_file}", "w", encoding="utf-8") as dst:
                 dst.write(src.read())
+    bing_file = "BingSiteAuth.xml"
+    if os.path.exists(bing_file):
+    with open(bing_file, "r", encoding="utf-8") as src:
+        with open(f"{PUBLIC_DIR}/{bing_file}", "w", encoding="utf-8") as dst:
+            dst.write(src.read())
+
 
     for p in published:
         c_key = p.get("compat_key") or p.get("slug")
