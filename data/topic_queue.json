@@ -1,12 +1,5 @@
 {
-  "pending": [
-    {
-      "slug": "lippert-ground-control-tt-fault-codes-overview",
-      "title": "Lippert Ground Control TT Fault Codes & Diagnostic Guide",
-      "category": "Leveling & Diagnostics",
-      "compat_key": "lippert-ground-control-tt-fault-codes-overview"
-    }
-  ],
+  "pending": [],
   "published": [
     {
       "slug": "wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-6355",
@@ -110,6 +103,29 @@
         "faqs": [
           {
             "q": "What should I verify before acting on Renogy Rover 2 20A 30A 40A LiFePO4 Battery Compatibility?",
+            "a": "Confirm existing amperage ratings, physical fitment, wiring gauge/connectors, and battery chemistry requirements against manufacturer manuals."
+          },
+          {
+            "q": "Does AI decide compatibility automatically?",
+            "a": "No. Fitment and cross-reference notes come from structured records and manufacturer documentation—never guessed by AI."
+          },
+          {
+            "q": "When should I consult a qualified RV technician?",
+            "a": "Always consult a qualified technician for 120V AC shore power, high-current DC wiring, or unfamiliar charging setups."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lippert-ground-control-tt-fault-codes-overview",
+      "title": "Lippert Ground Control TT Fault Codes & Diagnostic Guide",
+      "category": "Leveling & Diagnostics",
+      "compat_key": "lippert-ground-control-tt-fault-codes-overview",
+      "pack": {
+        "explanation": "This reference page compares Ground Control TT Leveling System against Ground Control TT Leveling System using documented specifications (Travel trailer electric leveling controller with diagnostic status/error indicators). Always verify physical clearances, electrical ratings, and manufacturer documentation before purchasing.",
+        "faqs": [
+          {
+            "q": "What should I verify before acting on Lippert Ground Control TT Fault Codes & Diagnostic Guide?",
             "a": "Confirm existing amperage ratings, physical fitment, wiring gauge/connectors, and battery chemistry requirements against manufacturer manuals."
           },
           {
