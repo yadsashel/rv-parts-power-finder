@@ -1,12 +1,6 @@
 {
   "pending": [
     {
-      "slug": "renogy-rover-2-20a-30a-40a-lifepo4-battery-compatibility",
-      "title": "Renogy Rover 2 20A 30A 40A LiFePO4 Battery Compatibility",
-      "category": "Solar & Lithium",
-      "compat_key": "renogy-rover-2-20a-30a-40a-lifepo4-battery-compatibility"
-    },
-    {
       "slug": "lippert-ground-control-tt-fault-codes-overview",
       "title": "Lippert Ground Control TT Fault Codes & Diagnostic Guide",
       "category": "Leveling & Diagnostics",
@@ -93,6 +87,29 @@
         "faqs": [
           {
             "q": "What should I verify before acting on Victron Orion-Tr Smart 12/12-30 Lithium Battery Charging Compatibility?",
+            "a": "Confirm existing amperage ratings, physical fitment, wiring gauge/connectors, and battery chemistry requirements against manufacturer manuals."
+          },
+          {
+            "q": "Does AI decide compatibility automatically?",
+            "a": "No. Fitment and cross-reference notes come from structured records and manufacturer documentation—never guessed by AI."
+          },
+          {
+            "q": "When should I consult a qualified RV technician?",
+            "a": "Always consult a qualified technician for 120V AC shore power, high-current DC wiring, or unfamiliar charging setups."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "renogy-rover-2-20a-30a-40a-lifepo4-battery-compatibility",
+      "title": "Renogy Rover 2 20A 30A 40A LiFePO4 Battery Compatibility",
+      "category": "Solar & Lithium",
+      "compat_key": "renogy-rover-2-20a-30a-40a-lifepo4-battery-compatibility",
+      "pack": {
+        "explanation": "This reference page compares Rover 2 MPPT Charge Controller (20A / 30A / 40A) against Rover 2 MPPT Charge Controller (20A / 30A / 40A) using documented specifications (MPPT solar charge controller supporting LiFePO4 (LFP) and lead-acid battery chemistry settings). Always verify physical clearances, electrical ratings, and manufacturer documentation before purchasing.",
+        "faqs": [
+          {
+            "q": "What should I verify before acting on Renogy Rover 2 20A 30A 40A LiFePO4 Battery Compatibility?",
             "a": "Confirm existing amperage ratings, physical fitment, wiring gauge/connectors, and battery chemistry requirements against manufacturer manuals."
           },
           {
