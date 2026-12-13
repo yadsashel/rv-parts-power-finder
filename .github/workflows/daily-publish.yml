@@ -1,0 +1,47 @@
+name: Daily RV Fitment Publisher
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run generator script
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://rv-parts-finder.vercel.app' }}
+          BATCH_SIZE: "1"
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AD_TOP_CODE: ${{ secrets.AD_TOP_CODE }}
+          AD_MID_CODE: ${{ secrets.AD_MID_CODE }}
+          AD_BOTTOM_CODE: ${{ secrets.AD_BOTTOM_CODE }}
+          AD_POPUNDER_CODE: ${{ secrets.AD_POPUNDER_CODE }}
+          ADS_TXT_CONTENT: ${{ secrets.ADS_TXT_CONTENT }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python scripts/generate.py
+
+      - name: Commit and push generated site & state
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: publish next RV fitment guide & update index"
+            git push
+          else
+            echo "No changes to commit."
+          fi
