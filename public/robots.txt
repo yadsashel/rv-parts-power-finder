@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rv-parts-finder.vercel.app/sitemap.xml
+Sitemap: https://rvfitment.vercel.app/sitemap.xml
