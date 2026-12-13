@@ -396,6 +396,11 @@ def write_legal_pages(year: int) -> list[str]:
 def rebuild_index_and_seo(published: list, components: dict, compat_map: dict) -> None:
     year = datetime.now(timezone.utc).year
     legal_files = write_legal_pages(year)
+    gsc_file = "google1dca411aa188f10d.html"
+    if os.path.exists(gsc_file):
+        with open(gsc_file, "r", encoding="utf-8") as src:
+            with open(f"{PUBLIC_DIR}/{gsc_file}", "w", encoding="utf-8") as dst:
+                dst.write(src.read())
 
     for p in published:
         c_key = p.get("compat_key") or p.get("slug")
