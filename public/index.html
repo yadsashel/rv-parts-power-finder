@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RV Parts & Power Finder — RV &amp; 12V Compatibility Reference</title>
+  <meta name="description" content="Structured RV component compatibility, replacement lookup, and 12V charging guides." />
+  <link rel="canonical" href="https://rv-parts-finder.vercel.app/" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#09090b] text-zinc-100 min-h-screen flex flex-col antialiased">
+  <header class="border-b border-zinc-800/90 bg-[#09090b]/95 backdrop-blur sticky top-0 z-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center gap-2.5 font-bold tracking-tight text-white text-base sm:text-lg">
+        <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+        <span>RV Parts &amp; Power Finder</span>
+      </a>
+      <nav class="flex items-center gap-5 text-xs sm:text-sm text-zinc-300">
+        <a href="/" class="hover:text-amber-400 transition">Finder</a>
+        <a href="/about.html" class="hover:text-amber-400 transition">About</a>
+        <a href="/affiliate-disclosure.html" class="hover:text-amber-400 transition">Disclosure</a>
+        <a href="/sitemap.xml" class="hover:text-amber-400 transition">Sitemap</a>
+      </nav>
+    </div>
+  </header>
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 space-y-6">
+    <section class="max-w-3xl space-y-3">
+      <p class="text-xs font-bold uppercase tracking-widest text-amber-400">RV &amp; 12V Fitment Index</p>
+      <h1 class="text-3xl sm:text-5xl font-bold text-white tracking-tight leading-tight">Verify RV parts &amp; power fitment fast.</h1>
+      <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">Model-specific cross-references, 12V converter &amp; lithium charging notes, and pre-purchase checks across US, UK, Canada, and Australia.</p>
+      <div class="pt-2">
+        <input id="search-box" type="search" placeholder="Search by model, brand, converter, solar, or fault code..." class="w-full px-4 py-3 rounded-xl bg-[#111115] border border-zinc-700 text-sm text-white placeholder-zinc-400 focus:outline-none focus:border-amber-400" />
+      </div>
+      <div class="flex flex-wrap gap-2 pt-1"><button type="button" data-cat="ALL" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-zinc-950 cursor-pointer">All</button><button type="button" data-cat="12V Converters" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#111115] text-zinc-200 border border-zinc-800 hover:border-amber-400 cursor-pointer">12V Converters</button></div>
+    </section>
+
+    
+
+    <section id="guides-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <a href="/wfco-wf-8955-ad-rep-compatible-replacement-for-magnetek-6355.html" data-cat="12V Converters" data-q="wfco wf-8955-ad-rep compatible replacement for magnetek 6355" class="guide-card block p-5 rounded-2xl bg-[#111115] border border-zinc-800 hover:border-amber-400/60 transition"><div class="text-[11px] font-bold uppercase tracking-wider text-amber-400">12V Converters</div><h2 class="text-base font-bold text-white mt-1.5 leading-snug">WFCO WF-8955-AD-REP Compatible Replacement for Magnetek 6355</h2><p class="text-xs text-zinc-400 mt-2">Specs table • Pre-buy checklist • Regional routing</p></a>
+    </section>
+
+    
+  </main>
+  <footer class="border-t border-zinc-800/90 py-8 text-xs text-zinc-400 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; 2026 RV Parts & Power Finder. Reference information only; verify exact part fitment with manufacturer documentation.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="/" class="hover:text-white transition">Home</a>
+        <a href="/about.html" class="hover:text-white transition">About</a>
+        <a href="/affiliate-disclosure.html" class="hover:text-white transition">Affiliate Disclosure</a>
+        <a href="/privacy-policy.html" class="hover:text-white transition">Privacy</a>
+        <a href="/disclaimer.html" class="hover:text-white transition">Disclaimer</a>
+        <a href="/sitemap.xml" class="hover:text-white transition">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function() {
+      const box = document.getElementById("search-box");
+      const cards = Array.from(document.querySelectorAll(".guide-card"));
+      const btns = Array.from(document.querySelectorAll(".cat-btn"));
+      let active = "ALL";
+      function filterCards() {
+        const q = (box ? box.value : "").trim().toLowerCase();
+        cards.forEach(c => {
+          const okCat = active === "ALL" || c.dataset.cat === active;
+          const okQ = !q || (c.dataset.q || "").includes(q) || (c.dataset.cat || "").toLowerCase().includes(q);
+          c.style.display = (okCat && okQ) ? "" : "none";
+        });
+      }
+      btns.forEach(b => b.addEventListener("click", () => {
+        active = b.dataset.cat;
+        btns.forEach(x => x.className = "cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#111115] text-zinc-200 border border-zinc-800 hover:border-amber-400 cursor-pointer");
+        b.className = "cat-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-amber-400 text-zinc-950 cursor-pointer";
+        filterCards();
+      }));
+      if (box) box.addEventListener("input", filterCards);
+    })();
+  </script>
+</body>
+</html>
