@@ -12,7 +12,7 @@ COMPAT_FILE = "data/compatibility.json"
 
 PUBLIC_DIR = "public"
 SITE_NAME = "RV Parts & Power Finder"
-SITE_URL = os.environ.get("SITE_URL", "https://rv-parts-finder.vercel.app").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://rvfitment.vercel.app").rstrip("/")
 BATCH_SIZE = int(os.environ.get("BATCH_SIZE", "1"))
 REFRESH_EXISTING = os.environ.get("REFRESH_EXISTING", "1").strip() in ("1", "true", "yes")
 
